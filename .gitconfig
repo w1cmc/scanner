@@ -1,0 +1,6 @@
+# Shared git settings for this repo. Git does not read this file on its own;
+# see README.md for the one command that turns it on.
+#
+# Hides ProScan's scanner memory slot numbers when git shows differences.
+[diff "proscan"]
+	textconv = "sed -E 's/^(SIN|TRN|QGL|SIF|TFQ|MCP|ABP|GIN|CIN|TIN|LIN),[0-9]*,/\\1,#,/'"
